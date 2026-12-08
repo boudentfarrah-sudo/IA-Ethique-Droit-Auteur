@@ -1,0 +1,371 @@
+\documentclass[11pt,aspectratio=169]{beamer}
+
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{tikz}
+
+
+\usetheme{Madrid}
+
+
+
+\definecolor{bleunuit}{HTML}{172554}
+\definecolor{bleuclair}{HTML}{315A85}
+\definecolor{vertethique}{HTML}{0F766E}
+\definecolor{ordoux}{HTML}{C49A45}
+\definecolor{grisfond}{HTML}{F1F5F9}
+\definecolor{gristexte}{HTML}{334155}
+
+\setbeamercolor{structure}{fg=bleunuit}
+
+\setbeamercolor{palette primary}{bg=bleunuit,fg=white}
+\setbeamercolor{palette secondary}{bg=bleuclair,fg=white}
+\setbeamercolor{palette tertiary}{bg=bleunuit,fg=white}
+\setbeamercolor{palette quaternary}{bg=ordoux,fg=white}
+
+\setbeamercolor{frametitle}{bg=bleunuit,fg=white}
+
+\setbeamercolor{block title}{bg=bleunuit,fg=white}
+\setbeamercolor{block body}{bg=grisfond,fg=gristexte}
+
+\setbeamercolor{block title example}{bg=vertethique,fg=white}
+\setbeamercolor{block body example}{bg=grisfond,fg=gristexte}
+
+\setbeamercolor{block title alerted}{bg=vertethique,fg=white}
+\setbeamercolor{block body alerted}{bg=grisfond,fg=gristexte}
+
+\setbeamercolor{alerted text}{fg=vertethique}
+
+
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize items}[circle]
+
+\setbeamertemplate{footline}{
+	\leavevmode
+	\hbox{
+		\begin{beamercolorbox}[
+			wd=.82\paperwidth,
+			ht=2.7ex,
+			dp=1ex,
+			leftskip=1em
+			]{author in head/foot}
+			\color{white}\insertshorttitle
+		\end{beamercolorbox}
+		\begin{beamercolorbox}[
+			wd=.18\paperwidth,
+			ht=2.7ex,
+			dp=1ex,
+			center
+			]{date in head/foot}
+			\color{white}\insertframenumber/\inserttotalframenumber
+		\end{beamercolorbox}
+	}
+}
+
+
+
+\title[IA, éthique et droit d'auteur]
+{Intelligence artificielle, éthique et droit d'auteur}
+
+\subtitle{Entre innovation technologique et responsabilité humaine}
+
+\author{
+	TFARRAH BOUDEN \and
+	RANIA AMELLAL \and
+	KHADIJA ESSHAIMY \and
+	FADILA BABADAIH
+}
+
+\institute{
+	École Nationale des Technologies Avancées -- ENTA Dakhla\\
+	Université Ibn Zohr\\
+	Encadré par : AYOUB JIBOUNI
+}
+
+\date{Année universitaire 2026--2027}
+
+
+\begin{document}
+	
+	
+	
+	{
+		\setbeamertemplate{footline}{}
+		
+		\begin{frame}[plain]
+			
+			\begin{tikzpicture}[remember picture,overlay]
+				
+				\fill[bleunuit]
+				(current page.south west) rectangle
+				(current page.north east);
+				
+				\fill[ordoux]
+				(current page.north west) rectangle
+				([yshift=-0.13cm]current page.north east);
+				
+			\end{tikzpicture}
+			
+			\vspace*{0.12cm}
+			
+			\begin{center}
+				
+				{\color{white}\Large\bfseries
+					UNIVERSITÉ IBN ZOHR}
+				
+				\vspace{0.08cm}
+				
+				{\color{white}\normalsize
+					ÉCOLE NATIONALE DES TECHNOLOGIES AVANCÉES}
+				
+				\vspace{0.28cm}
+				
+				{\color{ordoux}\rule{0.68\textwidth}{1.2pt}}
+				
+				\vspace{0.25cm}
+				
+				{\color{white}\LARGE\bfseries
+					INTELLIGENCE ARTIFICIELLE}
+				
+				\vspace{0.08cm}
+				
+				{\color{white}\LARGE\bfseries
+					ÉTHIQUE ET DROIT D'AUTEUR}
+				
+				\vspace{0.16cm}
+				
+				{\color{ordoux}\normalsize
+					Entre innovation technologique et responsabilité humaine}
+				
+				\vspace{0.27cm}
+				
+				{\color{ordoux}\rule{0.68\textwidth}{1.2pt}}
+				
+			\end{center}
+			
+			\vspace{0.25cm}
+			
+			\begin{columns}[T,onlytextwidth]
+				
+				\begin{column}{0.55\textwidth}
+					
+					\raggedright
+					
+					{\color{ordoux}\large\bfseries
+						PRÉSENTÉ PAR}
+					
+					\vspace{0.12cm}
+					
+					{\color{white}\normalsize TFARRAH BOUDEN}
+					
+					\vspace{0.07cm}
+					
+					{\color{white}\normalsize RANIA AMELLAL}
+					
+					\vspace{0.07cm}
+					
+					{\color{white}\normalsize KHADIJA ESSHAIMY}
+					
+					\vspace{0.07cm}
+					
+					{\color{white}\normalsize FADILA BABADAIH}
+					
+				\end{column}
+				
+				\begin{column}{0.38\textwidth}
+					
+					\raggedleft
+					
+					{\color{ordoux}\large\bfseries
+						ENCADRÉ PAR}
+					
+					\vspace{0.12cm}
+					
+					{\color{white}\normalsize\bfseries
+						PR.AYOUB JIBOUNI}
+					
+				\end{column}
+				
+			\end{columns}
+			
+			
+			
+			\begin{tikzpicture}[remember picture,overlay]
+				
+				\draw[ordoux,line width=0.8pt]
+				([xshift=-1.8cm,yshift=0.85cm]current page.south)
+				--
+				([xshift=1.8cm,yshift=0.85cm]current page.south);
+				
+				\node[
+				anchor=south,
+				yshift=0.28cm,
+				text=white,
+				font=\normalsize
+				]
+				at (current page.south)
+				{Année universitaire 2026--2027};
+				
+			\end{tikzpicture}
+			
+		\end{frame}
+	}
+	
+	
+	\begin{frame}{Plan de la présentation}
+		
+		\begin{enumerate}
+			
+			\item \textbf{Comprendre l'intelligence artificielle}
+			
+			\begin{itemize}
+				\item Définition et évolution
+				\item Domaines d'application
+			\end{itemize}
+			
+			\vspace{0.12cm}
+			
+			\item \textbf{Les enjeux éthiques}
+			
+			\begin{itemize}
+				\item Biais, transparence et responsabilité
+				\item Protection des données
+			\end{itemize}
+			
+			\vspace{0.12cm}
+			
+			\item \textbf{L'IA et le droit d'auteur}
+			
+			\begin{itemize}
+				\item Utilisation des œuvres pour entraîner les modèles
+				\item Statut des contenus générés
+			\end{itemize}
+			
+			\vspace{0.12cm}
+			
+			\item \textbf{Solutions et perspectives}
+			
+			\begin{itemize}
+				\item Cas pratique
+				\item Recommandations et perspectives
+			\end{itemize}
+			
+		\end{enumerate}
+		
+	\end{frame}
+	\input{slides/partie1}
+	\input{slides/partie2}
+	\input{slides/partie3}
+	\input{slides/partie4}
+	
+	\section{Conclusion}
+	
+	\begin{frame}{Conclusion : quelle place pour l'humain ?}
+		
+		\begin{center}
+			
+			{\Large\color{bleunuit}
+				L'intelligence artificielle est une opportunité,
+				mais également une responsabilité.
+			}
+			
+			\vspace{0.4cm}
+			
+			\begin{tikzpicture}[
+				box/.style={
+					rectangle,
+					rounded corners,
+					fill=grisfond,
+					draw=vertethique,
+					text width=2.8cm,
+					minimum height=1cm,
+					align=center,
+					font=\small
+				}
+				]
+				
+				\node[box] (a) at (0,0) {
+					Innovation\\
+					technologique
+				};
+				
+				\node[box] (b) at (4,0) {
+					Respect des\\
+					droits
+				};
+				
+				\node[box] (c) at (8,0) {
+					Responsabilité\\
+					humaine
+				};
+				
+			\end{tikzpicture}
+			
+			\vspace{0.5cm}
+			
+			\begin{block}{Notre message}
+				
+				L'avenir de l'IA ne dépend pas uniquement de ses performances,
+				mais aussi de notre capacité à l'utiliser avec discernement,
+				équité et respect des droits d'autrui.
+				
+			\end{block}
+			
+		\end{center}
+		
+	\end{frame}
+	
+	
+	\begin{frame}{Références bibliographiques}
+		
+		\small
+		
+		\begin{thebibliography}{9}
+			
+			\bibitem{unesco}
+			UNESCO (2021).
+			\newblock
+			\textit{Recommandation sur l'éthique de l'intelligence artificielle}.
+			\newblock UNESCO.
+			
+			\bibitem{wipo}
+			Organisation Mondiale de la Propriété Intellectuelle (OMPI).
+			\newblock
+			\textit{Intelligence artificielle et propriété intellectuelle}.
+			\newblock Site officiel : www.wipo.int
+			
+			\bibitem{eu}
+			Union européenne (2024).
+			\newblock
+			\textit{Règlement européen sur l'intelligence artificielle}.
+			\newblock Règlement (UE) 2024/1689.
+			
+			\bibitem{beamer}
+			Till Tantau et al.
+			\newblock
+			\textit{The Beamer Class}.
+			\newblock Documentation officielle de Beamer.
+			
+		\end{thebibliography}
+		
+		\vspace{0.25cm}
+		
+		\begin{center}
+			
+			\textcolor{vertethique}{
+				\textbf{Merci pour votre attention !}
+			}
+			
+		\end{center}
+		
+	\end{frame}
+	
+	
+	\end{document}
