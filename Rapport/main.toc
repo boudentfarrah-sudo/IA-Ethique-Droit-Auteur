@@ -1,13 +1,56 @@
 \babel@toc {french}{}\relax 
-\contentsline {chapter}{Introduction générale}{2}{}%
-\contentsline {chapter}{\numberline {1}Fondements de l'intelligence artificielle }{3}{}%
-\contentsline {section}{\numberline {1.1}Définition et évolution historique de l'IA}{3}{}%
-\contentsline {subsection}{\numberline {1.1.1}Définition de l'intelligence artificielle}{3}{}%
-\contentsline {subsection}{\numberline {1.1.2}Évolution historique de l'intelligence artificielle}{3}{}%
-\contentsline {section}{\numberline {1.2}Les principales catégories de l'intelligence artificielle}{4}{}%
-\contentsline {section}{\numberline {1.3}Fonctionnement général des systèmes d'intelligence artificielle}{5}{}%
-\contentsline {section}{\numberline {1.4}Domaines d'application}{5}{}%
-\contentsline {section}{\numberline {1.5}L'essor de l'intelligence artificielle générative}{6}{}%
-\contentsline {subsection}{\numberline {1.5.1}L'émergence de l'IA générative}{6}{}%
-\contentsline {subsection}{\numberline {1.5.2}Les principales capacités de l'IA générative}{7}{}%
-\contentsline {subsection}{\numberline {1.5.3}Les domaines d'utilisation et les enjeux}{7}{}%
+\contentsline {chapter}{Introduction générale}{3}{}%
+\contentsline {chapter}{\numberline {1}Fondements de l'intelligence artificielle }{4}{}%
+\contentsline {section}{\numberline {1.1}Définition et évolution historique de l'IA}{4}{}%
+\contentsline {subsection}{\numberline {1.1.1}Définition de l'intelligence artificielle}{4}{}%
+\contentsline {subsection}{\numberline {1.1.2}Évolution historique de l'intelligence artificielle}{4}{}%
+\contentsline {section}{\numberline {1.2}Les principales catégories de l'intelligence artificielle}{5}{}%
+\contentsline {section}{\numberline {1.3}Fonctionnement général des systèmes d'intelligence artificielle}{6}{}%
+\contentsline {section}{\numberline {1.4}Domaines d'application}{6}{}%
+\contentsline {section}{\numberline {1.5}L'essor de l'intelligence artificielle générative}{7}{}%
+\contentsline {subsection}{\numberline {1.5.1}L'émergence de l'IA générative}{7}{}%
+\contentsline {subsection}{\numberline {1.5.2}Les principales capacités de l'IA générative}{8}{}%
+\contentsline {subsection}{\numberline {1.5.3}Les domaines d'utilisation et les enjeux}{8}{}%
+\contentsline {chapter}{\numberline {2}Les enjeux éthiques de l'intelligence artificielle}{9}{}%
+\contentsline {section}{\numberline {2.1}Définition de l'éthique de l'AI}{9}{}%
+\contentsline {subsection}{\numberline {2.1.1}Les principes fondamentaux}{9}{}%
+\contentsline {subsection}{\numberline {2.1.2}Les textes de référence}{10}{}%
+\contentsline {section}{\numberline {2.2}Biais algorithmiques et discrimination}{10}{}%
+\contentsline {subsection}{\numberline {2.2.1}Les origines des biais}{10}{}%
+\contentsline {subsection}{\numberline {2.2.2}Des exemples marquants}{10}{}%
+\contentsline {section}{\numberline {2.3}Protection des données personnelles et vie privée}{10}{}%
+\contentsline {section}{\numberline {2.4}Le cadre juridique}{11}{}%
+\contentsline {section}{\numberline {2.5}Transparence et explicabilité des algorithmes}{11}{}%
+\contentsline {subsection}{\numberline {2.5.1}Le problème de la « boîte noire »}{11}{}%
+\contentsline {subsection}{\numberline {2.5.2}Ce qu'impose désormais le droit}{12}{}%
+\contentsline {section}{\numberline {2.6}Responsabilité humaine et utilisation responsable}{12}{}%
+\contentsline {subsection}{\numberline {2.6.1}Le principe du contrôle humain}{12}{}%
+\contentsline {subsection}{\numberline {2.6.2}Vers une utilisation responsable}{12}{}%
+\contentsline {section}{\numberline {2.7}Source}{12}{}%
+\contentsline {chapter}{\numberline {3}Intelligence artificielle et droit d'auteur}{13}{}%
+\contentsline {section}{\numberline {3.1}Définition du droit d'auteur}{13}{}%
+\contentsline {subsection}{\numberline {3.1.1}Définition et principe général}{13}{}%
+\contentsline {subsection}{\numberline {3.1.2}Les droits moraux}{13}{}%
+\contentsline {subsection}{\numberline {3.1.3}Les droits patrimoniaux}{13}{}%
+\contentsline {subsection}{\numberline {3.1.4}La condition d'originalité}{13}{}%
+\contentsline {section}{\numberline {3.2}Utilisation des œuvres protégées dans l'entraînement des IA}{14}{}%
+\contentsline {subsection}{\numberline {3.2.1}Fonctionnement pratique de l'entraînement}{14}{}%
+\contentsline {subsection}{\numberline {3.2.2}Croisement avec le droit d'auteur}{14}{}%
+\contentsline {subsection}{\numberline {3.2.3}Exceptions légales et licences}{14}{}%
+\contentsline {subsection}{\numberline {3.2.4}Transparence et données}{14}{}%
+\contentsline {section}{\numberline {3.3}Créations générées par l'intelligence artificielle}{14}{}%
+\contentsline {subsection}{\numberline {3.3.1}Définition et question de la protection}{14}{}%
+\contentsline {subsection}{\numberline {3.3.2}Degré d'intervention humaine et enjeux pratiques}{14}{}%
+\contentsline {subsection}{\numberline {3.3.3}Génération directe et usage encadré par l'humain}{15}{}%
+\contentsline {subsection}{\numberline {3.3.4}Conséquences pratiques et exploitation des contenus}{15}{}%
+\contentsline {section}{\numberline {3.4}Plagiat, imitation et propriété intellectuelle}{15}{}%
+\contentsline {subsection}{\numberline {3.4.1}Plagiat et imitation à l'ère de l'IA}{15}{}%
+\contentsline {subsection}{\numberline {3.4.2}Cadre global de la propriété intellectuelle}{15}{}%
+\contentsline {subsection}{\numberline {3.4.3}Enjeux éthiques et économiques de l'imitation}{15}{}%
+\contentsline {subsection}{\numberline {3.4.4}Bonnes pratiques et prévention des litiges}{15}{}%
+\contentsline {chapter}{\numberline {4}Régulation, défis et avenir de l'intelligence artificielle}{16}{}%
+\contentsline {section}{\numberline {4.1}Le besoin mondial d'une gouvernance de l'IA}{17}{}%
+\contentsline {section}{\numberline {4.2}Les grandes réglementations internationales et européennes}{19}{}%
+\contentsline {section}{\numberline {4.3}Cadre juridique national et perspectives locales}{22}{}%
+\contentsline {subsection}{\numberline {4.3.1}Les piliers juridiques existants}{22}{}%
+\contentsline {section}{\numberline {4.4}Vers une IA de confiance : synthèse et recommandations}{23}{}%
