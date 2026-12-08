@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.5)  7 DEC 2026 16:25
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.5)  8 DEC 2026 17:01
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -332,11 +332,11 @@ File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 
 Package babel Info: Main language set to 'french'.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <12> on input line 46.
+(Font)              <12> on input line 48.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 46.
+(Font)              <8> on input line 48.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 46.
+(Font)              <6> on input line 48.
 [1
 
 {C:/Users/user/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}] (main.toc
@@ -426,40 +426,213 @@ Overfull \hbox (2.17062pt too wide) in paragraph at lines 59--63
 Chapitre 3.
 [13
 
-] [14]) (Chapitres/chapitre4.tex) [15] (main.aux)
+] [14]) (Chapitres/chapitre4.tex [15]
+Chapitre 4.
+[16
+
+] [17]
+
+LaTeX Warning: File `gouvernance_ia.jpg.jpeg' not found on input line 37.
+
+
+! Package pdftex.def Error: File `gouvernance_ia.jpg.jpeg' not found: using dra
+ft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.37 ...h=0.78\textwidth]{gouvernance_ia.jpg.jpeg}
+                                                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+[18]
+Underfull \hbox (badness 1484) in paragraph at lines 71--71
+\T1/cmr/m/n/12 cog-ni-tive, sur-veillance bio-mé-
+ []
+
+
+Underfull \hbox (badness 1226) in paragraph at lines 71--71
+[]|\T1/cmr/m/n/12 Audit de confor-mité, ges-tion
+ []
+
+
+Underfull \hbox (badness 3826) in paragraph at lines 71--71
+\T1/cmr/m/n/12 des risques, su-per-vi-sion hu-
+ []
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+
+Underfull \hbox (badness 2080) in paragraph at lines 88--88
+[]|\T1/cmr/bx/n/12 Textes et cadres
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 88--88
+[]|\T1/cmr/bx/n/12 Mécanisme de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 88--88
+[]|\T1/cmr/bx/n/12 Union eu-ro-
+ []
+
+
+Underfull \hbox (badness 1874) in paragraph at lines 88--88
+[]|\T1/cmr/m/n/12 AI Act (Rè-gle-ment
+ []
+
+
+Underfull \hbox (badness 5504) in paragraph at lines 88--88
+\T1/cmr/m/n/12 cu-rité des ci-toyens
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 88--88
+[]|\T1/cmr/m/n/12 Bureau eu-ro-péen
+ []
+
+
+Underfull \hbox (badness 3930) in paragraph at lines 88--88
+\T1/cmr/m/n/12 de l'IA et au-to-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 88--88
+\T1/cmr/m/n/12 ri-tés na-tio-nales
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 88--88
+[]|\T1/cmr/m/n/12 Favoriser l'in-no-va-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 88--88
+\T1/cmr/m/n/12 tion ra-pide et le
+ []
+
+
+Underfull \hbox (badness 4832) in paragraph at lines 88--88
+\T1/cmr/m/n/12 lea-der-ship tech-no-lo-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 88--88
+[]|\T1/cmr/m/n/12 Engagements
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 88--88
+\T1/cmr/m/n/12 tre-prises, agences
+ []
+
+
+Underfull \hbox (badness 7468) in paragraph at lines 88--88
+\T1/cmr/m/n/12 sec-to-rielles (FTC,
+ []
+
+
+Underfull \hbox (badness 3492) in paragraph at lines 88--88
+[]|\T1/cmr/m/n/12 Règlements sur les
+ []
+
+
+Underfull \hbox (badness 2512) in paragraph at lines 88--88
+\T1/cmr/m/n/12 al-go-rithmes et l'IA
+ []
+
+
+Underfull \hbox (badness 8189) in paragraph at lines 88--88
+[]|\T1/cmr/m/n/12 Souveraineté nu-mé-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 88--88
+[]|\T1/cmr/m/n/12 Enregistrement
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 88--88
+\T1/cmr/m/n/12 obli-ga-toire des
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 88--88
+\T1/cmr/m/n/12 al-go-rithmes au-
+ []
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+[19] [20]
+
+LaTeX Warning: File `maroc_numerique.jpg.jpeg' not found on input line 123.
+
+
+! Package pdftex.def Error: File `maroc_numerique.jpg.jpeg' not found: using dr
+aft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.123 ...0.78\textwidth]{maroc_numerique.jpg.jpeg}
+                                                  
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
+
+LaTeX Warning: `!h' float specifier changed to `!ht'.
+
+[21] [22]
+
+LaTeX Warning: Reference `tab:cadre_maroc' on page 23 undefined on input line 1
+47.
+
+[23] [24]) [25] (main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
 
 
+LaTeX Warning: There were undefined references.
+
+
 LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 5316 strings out of 467871
- 92858 string characters out of 5418854
- 517473 words of memory out of 5000000
- 34131 multiletter control sequences out of 15000+600000
- 642345 words of font info for 67 fonts, out of 8000000 for 9000
+ 5390 strings out of 467871
+ 95044 string characters out of 5418854
+ 518552 words of memory out of 5000000
+ 34202 multiletter control sequences out of 15000+600000
+ 643698 words of font info for 70 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 57i,10n,65p,623b,411s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\user\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1
-095.pk> <C:\Users\user\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\
-ecbx1095.pk> <C:\Users\user\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dp
-i600\tcrm1200.pk> <C:\Users\user\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/
-ec/dpi600\eccc1200.pk> <C:\Users\user\AppData\Local\MiKTeX\fonts/pk/ljfour/jkna
-ppen/ec/dpi600\ecti1200.pk> <C:\Users\user\AppData\Local\MiKTeX\fonts/pk/ljfour
-/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\user\AppData\Local\MiKTeX\fonts/pk/l
-jfour/jknappen/ec/dpi600\ecbx1728.pk> <C:\Users\user\AppData\Local\MiKTeX\fonts
-/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\user\AppData\Local\MiKTeX\
-fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\user\AppData\Local\Mi
-KTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx2074.pk> <C:\Users\user\AppData\Loc
-al\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx2488.pk> <C:\Users\user\AppDat
-a\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1440.pk>
-Output written on main.pdf (16 pages, 770916 bytes).
+ 57i,10n,65p,1038b,411s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\user\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbi1
+200.pk> <C:\Users\user\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\
+tcbx1200.pk> <C:\Users\user\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dp
+i600\ectt1200.pk> <C:\Users\user\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/
+ec/dpi600\ecrm1095.pk> <C:\Users\user\AppData\Local\MiKTeX\fonts/pk/ljfour/jkna
+ppen/ec/dpi600\ecbx1095.pk> <C:\Users\user\AppData\Local\MiKTeX\fonts/pk/ljfour
+/jknappen/ec/dpi600\tcrm1200.pk> <C:\Users\user\AppData\Local\MiKTeX\fonts/pk/l
+jfour/jknappen/ec/dpi600\eccc1200.pk> <C:\Users\user\AppData\Local\MiKTeX\fonts
+/pk/ljfour/jknappen/ec/dpi600\ecti1200.pk> <C:\Users\user\AppData\Local\MiKTeX\
+fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\user\AppData\Local\Mi
+KTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk> <C:\Users\user\AppData\Loc
+al\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\user\AppDat
+a\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\user\A
+ppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx2074.pk> <C:\Users\u
+ser\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx2488.pk> <C:\Us
+ers\user\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1440.pk>
+Output written on main.pdf (26 pages, 824123 bytes).
 PDF statistics:
- 554 PDF objects out of 1000 (max. 8388607)
+ 674 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
  16 words of extra memory for PDF output out of 10000 (max. 10000000)
 

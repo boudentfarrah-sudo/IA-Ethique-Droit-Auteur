@@ -48,3 +48,9 @@
 \contentsline {subsection}{\numberline {3.4.2}Cadre global de la propriété intellectuelle}{15}{}%
 \contentsline {subsection}{\numberline {3.4.3}Enjeux éthiques et économiques de l'imitation}{15}{}%
 \contentsline {subsection}{\numberline {3.4.4}Bonnes pratiques et prévention des litiges}{15}{}%
+\contentsline {chapter}{\numberline {4}Régulation, défis et avenir de l'intelligence artificielle}{16}{}%
+\contentsline {section}{\numberline {4.1}Le besoin mondial d'une gouvernance de l'IA}{17}{}%
+\contentsline {section}{\numberline {4.2}Les grandes réglementations internationales et européennes}{19}{}%
+\contentsline {section}{\numberline {4.3}Cadre juridique national et perspectives locales}{22}{}%
+\contentsline {subsection}{\numberline {4.3.1}Les piliers juridiques existants}{22}{}%
+\contentsline {section}{\numberline {4.4}Vers une IA de confiance : synthèse et recommandations}{24}{}%
