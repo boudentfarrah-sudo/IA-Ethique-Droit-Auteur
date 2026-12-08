@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.5)  8 DEC 2026 17:17
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.5)  8 DEC 2026 17:52
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -328,11 +328,11 @@ File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 
 Package babel Info: Main language set to 'french'.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <12> on input line 46.
+(Font)              <12> on input line 48.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 46.
+(Font)              <8> on input line 48.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 46.
+(Font)              <6> on input line 48.
 [1
 
 {C:/Users/user/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}] (main.toc
@@ -424,243 +424,19 @@ Chapitre 3.
 
 ] [14]) (Chapitres/chapitre4.tex [15]
 Chapitre 4.
-! Illegal unit of measure (pt inserted).
-<to be read again> 
-                   \relax 
-l.3 ...Introduction du chapitre} \par\vspace{0.25}
-                                                  
-Dimensions can be in units of em, ex, in, pt, pc,
-cm, mm, dd, cc, nd, nc, bp, or sp; but yours is a new one!
-I'll assume that you meant to say pt, for printer's points.
-To recover gracefully from this error, it's best to
-delete the erroneous units; e.g., type `2' to delete
-two letters. (See Chapter 27 of The TeXbook.)
-
 [16
 
 ] [17]
-
-LaTeX Warning: File `gouvernance_ia.jpg.jpng' not found on input line 35.
-
-
-! LaTeX Error: Unknown graphics extension: .jpng.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.35 ...h=0.78\textwidth]{gouvernance_ia.jpg.jpng}
-                                                  
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
-
-[18]
-! Undefined control sequence.
-<recently read> \rowcolor 
-                          
-l.69 	\end{tabularx}
-                    
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Undefined control sequence.
-<inserted text> ...lor {bleuPrincipal} \textcolor 
-                                                  {white}{Niveau de risque} ...
-l.69 	\end{tabularx}
-                    
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Undefined control sequence.
-<inserted text> ...Niveau de risque} & \textcolor 
-                                                  {white}{\textbf {Exemples ...
-l.69 	\end{tabularx}
-                    
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Undefined control sequence.
-<inserted text> ... d'applications}} & \textcolor 
-                                                  {white}{\textbf {Obligatio...
-l.69 	\end{tabularx}
-                    
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Undefined control sequence.
-<recently read> \rowcolor 
-                          
-l.69 	\end{tabularx}
-                    
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Undefined control sequence.
-<recently read> \rowcolor 
-                          
-l.69 	\end{tabularx}
-                    
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Undefined control sequence.
-<recently read> \rowcolor 
-                          
-l.69 	\end{tabularx}
-                    
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Undefined control sequence.
-<inserted text> ...lor {bleuPrincipal} \textcolor 
-                                                  {white}{Niveau de risque} ...
-l.69 	\end{tabularx}
-                    
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Undefined control sequence.
-<inserted text> ...Niveau de risque} & \textcolor 
-                                                  {white}{\textbf {Exemples ...
-l.69 	\end{tabularx}
-                    
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Undefined control sequence.
-<inserted text> ... d'applications}} & \textcolor 
-                                                  {white}{\textbf {Obligatio...
-l.69 	\end{tabularx}
-                    
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Undefined control sequence.
-<recently read> \rowcolor 
-                          
-l.69 	\end{tabularx}
-                    
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Undefined control sequence.
-<recently read> \rowcolor 
-                          
-l.69 	\end{tabularx}
-                    
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Undefined control sequence.
-<recently read> \rowcolor 
-                          
-l.69 	\end{tabularx}
-                    
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Undefined control sequence.
-<inserted text> ...lor {bleuPrincipal} \textcolor 
-                                                  {white}{Niveau de risque} ...
-l.69 	\end{tabularx}
-                    
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 69--69
-[]|\T1/cmr/bx/n/12 bleuPrincipal
- []
-
-
-Underfull \hbox (badness 1038) in paragraph at lines 69--69
-\T1/cmr/bx/n/12 whi-te-Ni-veau de
- []
-
-! Undefined control sequence.
-<inserted text> ...Niveau de risque} & \textcolor 
-                                                  {white}{\textbf {Exemples ...
-l.69 	\end{tabularx}
-                    
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 69--69
-[]|\T1/cmr/m/n/12 white\T1/cmr/bx/n/12 Exemples d'ap-pli-ca-
- []
-
-! Undefined control sequence.
-<inserted text> ... d'applications}} & \textcolor 
-                                                  {white}{\textbf {Obligatio...
-l.69 	\end{tabularx}
-                    
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-
+<Chapitres/gouvernance_ia.jpg.jpeg, id=73, 1381.16pt x 770.88pt>
+File: Chapitres/gouvernance_ia.jpg.jpeg Graphic file (type jpg)
+<use Chapitres/gouvernance_ia.jpg.jpeg>
+Package pdftex.def Info: Chapitres/gouvernance_ia.jpg.jpeg  used on input line 
+35.
+(pdftex.def)             Requested size: 355.08984pt x 198.18916pt.
+ [18 <./Chapitres/gouvernance_ia.jpg.jpeg>]
 Underfull \hbox (badness 1484) in paragraph at lines 69--69
 \T1/cmr/m/n/12 cog-ni-tive, sur-veillance bio-m�-
  []
-
-! Undefined control sequence.
-<recently read> \rowcolor 
-                          
-l.69 	\end{tabularx}
-                    
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
 
 
 Underfull \hbox (badness 1226) in paragraph at lines 69--69
@@ -672,263 +448,24 @@ Underfull \hbox (badness 3826) in paragraph at lines 69--69
 \T1/cmr/m/n/12 des risques, su-per-vi-sion hu-
  []
 
-! Undefined control sequence.
-<recently read> \rowcolor 
-                          
-l.69 	\end{tabularx}
-                    
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-
-Underfull \hbox (badness 1642) in paragraph at lines 69--69
-[]|\T1/cmr/bx/n/12 bleuClair Mi-ni-
- []
-
 
 LaTeX Warning: `!h' float specifier changed to `!ht'.
 
 
-! Package array Error:  Illegal pream-token (\textwidth): `c' used.
-
-See the array package documentation for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.80 	\begin{tabular}{\textwidth}
-                                 {|>{\bfseries}p{3.1cm}|p{3.8cm}|X|p{3.5cm}|}
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
-
-! Misplaced \noalign.
-\hline ->\noalign 
-                  {\ifnum 0=`}\fi \hrule \@height \arrayrulewidth \futurelet...
-l.81 		\hline
-             
-I expect to see \noalign only after the \cr of
-an alignment. Proceed, and I'll ignore this case.
-
-! You can't use `\hrule' here except with leaders.
-\hline ->\noalign {\ifnum 0=`}\fi \hrule 
-                                         \@height \arrayrulewidth \futurelet...
-l.81 		\hline
-             
-To put a horizontal rule in an hbox or an alignment,
-you should use \leaders or \hrulefill (see The TeXbook).
-
-! Missing number, treated as zero.
-<to be read again> 
-                   \futurelet 
-l.81 		\hline
-             
-A number should have been here; I inserted `0'.
-(If you can't figure out why I needed to see a number,
-look up `weird error' in the index to The TeXbook.)
-
-! Illegal unit of measure (pt inserted).
-<to be read again> 
-                   \futurelet 
-l.81 		\hline
-             
-Dimensions can be in units of em, ex, in, pt, pc,
-cm, mm, dd, cc, nd, nc, bp, or sp; but yours is a new one!
-I'll assume that you meant to say pt, for printer's points.
-To recover gracefully from this error, it's best to
-delete the erroneous units; e.g., type `2' to delete
-two letters. (See Chapter 27 of The TeXbook.)
-
-! Undefined control sequence.
-<recently read> \rowcolor 
-                          
-l.82 		\rowcolor
-                {bleuPrincipal} \textcolor{white}{Pôle régional} & \textco...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Undefined control sequence.
-l.82 		\rowcolor{bleuPrincipal} \textcolor
-                                          {white}{Pôle régional} & \textco...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Extra alignment tab has been changed to \cr.
-<recently read> \endtemplate 
-                             
-l.82 ...ipal} \textcolor{white}{Pôle régional} &
-                                                   \textcolor{white}{\textbf...
-You have given more \span or & marks than there were
-in the preamble to the \halign or \valign now in progress.
-So I'll assume that you meant to type \cr instead.
-
-! Undefined control sequence.
-l.82 ...color{white}{Pôle régional} & \textcolor
-                                                  {white}{\textbf{Textes et ...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Extra alignment tab has been changed to \cr.
-<recently read> \endtemplate 
-                             
-l.82 ...{white}{\textbf{Textes et cadres clés}} &
-                                                   \textcolor{white}{\textbf...
-You have given more \span or & marks than there were
-in the preamble to the \halign or \valign now in progress.
-So I'll assume that you meant to type \cr instead.
-
-! Undefined control sequence.
-l.82 ...xtbf{Textes et cadres clés}} & \textcolor
-                                                  {white}{\textbf{Philosophi...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Extra alignment tab has been changed to \cr.
-<recently read> \endtemplate 
-                             
-l.82 ...te}{\textbf{Philosophie réglementaire}} &
-                                                   \textcolor{white}{\textbf...
-You have given more \span or & marks than there were
-in the preamble to the \halign or \valign now in progress.
-So I'll assume that you meant to type \cr instead.
-
-! Undefined control sequence.
-l.82 ...{Philosophie réglementaire}} & \textcolor
-                                                  {white}{\textbf{Mécanisme...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Extra alignment tab has been changed to \cr.
-<recently read> \endtemplate 
-                             
-l.83 		Union européenne &
-                           AI Act (Règlement UE 2024/1689) & Protection des...
-You have given more \span or & marks than there were
-in the preamble to the \halign or \valign now in progress.
-So I'll assume that you meant to type \cr instead.
-
-! Extra alignment tab has been changed to \cr.
-<recently read> \endtemplate 
-                             
-l.83 ...�enne & AI Act (Règlement UE 2024/1689) &
-                                                   Protection des droits fon...
-You have given more \span or & marks than there were
-in the preamble to the \halign or \valign now in progress.
-So I'll assume that you meant to type \cr instead.
-
-! Extra alignment tab has been changed to \cr.
-<recently read> \endtemplate 
-                             
-l.83 ...ux et sécurité des citoyens avant tout &
-                                                   Bureau européen de l'IA ...
-You have given more \span or & marks than there were
-in the preamble to the \halign or \valign now in progress.
-So I'll assume that you meant to type \cr instead.
-
-! Undefined control sequence.
-<recently read> \rowcolor 
-                          
-l.84 		\rowcolor
-                {bleuClair} États-Unis & Cadre de gestion des risques du NI...
-The control sequence at the end of the top line
-of your error message was never \def'ed. If you have
-misspelled it (e.g., `\hobx'), type `I' and the correct
-spelling (e.g., `I\hbox'). Otherwise just continue,
-and I'll forget about whatever was undefined.
-
-! Extra alignment tab has been changed to \cr.
-<recently read> \endtemplate 
-                             
-l.84 		\rowcolor{bleuClair} États-Unis &
-                                          Cadre de gestion des risques du NI...
-You have given more \span or & marks than there were
-in the preamble to the \halign or \valign now in progress.
-So I'll assume that you meant to type \cr instead.
-
-! Extra alignment tab has been changed to \cr.
-<recently read> \endtemplate 
-                             
-l.84 ...des risques du NIST \& lois sectorielles &
-                                                   Favoriser l'innovation ra...
-You have given more \span or & marks than there were
-in the preamble to the \halign or \valign now in progress.
-So I'll assume that you meant to type \cr instead.
-
-! Extra alignment tab has been changed to \cr.
-<recently read> \endtemplate 
-                             
-l.84 ...hip technologique par des normes souples &
-                                                   Engagements volontaires d...
-You have given more \span or & marks than there were
-in the preamble to the \halign or \valign now in progress.
-So I'll assume that you meant to type \cr instead.
-
-! Extra alignment tab has been changed to \cr.
-<recently read> \endtemplate 
-                             
-l.85 		Chine &
-               Règlements sur les algorithmes et l'IA générative & Souver...
-You have given more \span or & marks than there were
-in the preamble to the \halign or \valign now in progress.
-So I'll assume that you meant to type \cr instead.
-
-! Extra alignment tab has been changed to \cr.
-<recently read> \endtemplate 
-                             
-l.85 ...sur les algorithmes et l'IA générative &
-                                                   Souveraineté numérique,...
-You have given more \span or & marks than there were
-in the preamble to the \halign or \valign now in progress.
-So I'll assume that you meant to type \cr instead.
-
-! Extra alignment tab has been changed to \cr.
-<recently read> \endtemplate 
-                             
-l.85 ...�curité nationale et stabilité sociale &
-                                                   Enregistrement obligatoir...
-You have given more \span or & marks than there were
-in the preamble to the \halign or \valign now in progress.
-So I'll assume that you meant to type \cr instead.
-
-
-LaTeX Warning: `!h' float specifier changed to `!ht'.
+LaTeX Warning: Reference `tab:comparaison_mondiale' on page 19 undefined on inp
+ut line 75.
 
 [19] [20]
-
-LaTeX Warning: File `maroc_numerique.jpg.jpng' not found on input line 121.
-
-
-! LaTeX Error: Unknown graphics extension: .jpng.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.121 ...0.78\textwidth]{maroc_numerique.jpg.jpng}
-                                                  
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
-
-[21]
+<Chapitres/maroc_numerique.jpg.jpeg, id=84, 1027.84pt x 574.145pt>
+File: Chapitres/maroc_numerique.jpg.jpeg Graphic file (type jpg)
+<use Chapitres/maroc_numerique.jpg.jpeg>
+Package pdftex.def Info: Chapitres/maroc_numerique.jpg.jpeg  used on input line
+ 107.
+(pdftex.def)             Requested size: 355.08984pt x 198.35182pt.
+ [21 <./Chapitres/maroc_numerique.jpg.jpeg>]
 
 LaTeX Warning: Reference `tab:cadre_maroc' on page 22 undefined on input line 1
-45.
+31.
 
 [22] [23]) [24] (main.aux)
  ***********
@@ -941,13 +478,13 @@ LaTeX Warning: There were undefined references.
 
  ) 
 Here is how much of TeX's memory you used:
- 5387 strings out of 467871
- 95013 string characters out of 5418854
- 517512 words of memory out of 5000000
- 34200 multiletter control sequences out of 15000+600000
+ 5345 strings out of 467871
+ 93678 string characters out of 5418854
+ 517486 words of memory out of 5000000
+ 34158 multiletter control sequences out of 15000+600000
  643385 words of font info for 69 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 57i,10n,65p,1049b,411s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 57i,10n,65p,1038b,411s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\user\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbi1
 200.pk> <C:\Users\user\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\
 tcbx1200.pk> <C:\Users\user\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dp
@@ -963,9 +500,9 @@ al\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\user\AppDat
 a\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx2074.pk> <C:\Users\user\A
 ppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx2488.pk> <C:\Users\u
 ser\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1440.pk>
-Output written on main.pdf (25 pages, 818101 bytes).
+Output written on main.pdf (25 pages, 1043037 bytes).
 PDF statistics:
- 653 PDF objects out of 1000 (max. 8388607)
+ 648 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 16 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 26 words of extra memory for PDF output out of 10000 (max. 10000000)
 
