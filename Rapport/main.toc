@@ -1,0 +1,13 @@
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{Introduction générale}{2}{}%
+\contentsline {chapter}{\numberline {1}Fondements de l'intelligence artificielle }{3}{}%
+\contentsline {section}{\numberline {1.1}Définition et évolution historique de l'IA}{3}{}%
+\contentsline {subsection}{\numberline {1.1.1}Définition de l'intelligence artificielle}{3}{}%
+\contentsline {subsection}{\numberline {1.1.2}Évolution historique de l'intelligence artificielle}{3}{}%
+\contentsline {section}{\numberline {1.2}Les principales catégories de l'intelligence artificielle}{4}{}%
+\contentsline {section}{\numberline {1.3}Fonctionnement général des systèmes d'intelligence artificielle}{5}{}%
+\contentsline {section}{\numberline {1.4}Domaines d'application}{5}{}%
+\contentsline {section}{\numberline {1.5}L'essor de l'intelligence artificielle générative}{6}{}%
+\contentsline {subsection}{\numberline {1.5.1}L'émergence de l'IA générative}{6}{}%
+\contentsline {subsection}{\numberline {1.5.2}Les principales capacités de l'IA générative}{7}{}%
+\contentsline {subsection}{\numberline {1.5.3}Les domaines d'utilisation et les enjeux}{7}{}%
